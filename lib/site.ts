@@ -11,7 +11,7 @@ export const siteConfig = {
   },
   links: {
     youtube: "https://www.youtube.com/@evelasting",
-    telegram: "https://t.me/fYq2zyjtqzdlNjgy",
+    telegram: "https://t.me/evelasting1",
     spotify:
       "https://open.spotify.com/artist/3nTuhNtsxzV6yakWQ5rwvX?si=CyBCSBSZQ_aVh-XzlGWO9A&nd=1&dlsi=0fa4c322491c44dc",
     soundcloud: "https://soundcloud.com/evelasting1",

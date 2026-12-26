@@ -39,6 +39,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       images: [`${siteConfig.url}/og/evelasting-og.jpg`],
     },
     {
+      url: `${siteConfig.url}/links`,
+      lastModified: new Date("2026-12-26"),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${siteConfig.url}/listen/i-never-died`,
+      lastModified: new Date("2026-12-26"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+      images: [`${siteConfig.url}/smartlinks/i-never-died.jpg`],
+    },
+    {
       url: `${siteConfig.url}/privacy`,
       lastModified,
       changeFrequency: "yearly",

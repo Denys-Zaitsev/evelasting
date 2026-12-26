@@ -52,8 +52,10 @@ export default function Navbar() {
     { href: "/music", label: t("music") },
     { href: sectionHref("story"), label: t("story") },
     { href: "/about", label: t("about") },
-    { href: sectionHref("contact"), label: t("contact") },
+    { href: "/links", label: t("contact") },
   ];
+
+  const isCurrent = (href: string) => pathname === href || (href === "/links" && pathname.startsWith("/listen/"));
 
   const handleLogoClick = (event: MouseEvent<HTMLAnchorElement>) => {
     if (pathname !== "/") {
@@ -136,7 +138,7 @@ export default function Navbar() {
           <Link
             key={item.href}
             href={item.href}
-            aria-current={pathname === item.href ? "page" : undefined}
+            aria-current={isCurrent(item.href) ? "page" : undefined}
             className="
               group/nav relative py-2
               outline-none
@@ -158,7 +160,7 @@ export default function Navbar() {
                 transition-transform duration-300
                 ease-[cubic-bezier(0.22,1,0.36,1)]
                 group-hover/nav:scale-x-100
-                group-focus-visible/nav:scale-x-100
+                group-focus-visible/nav:scale-x-100 group-aria-[current=page]/nav:scale-x-100
               "
             />
           </Link>
@@ -208,7 +210,7 @@ export default function Navbar() {
               key={item.href}
               href={item.href}
               onClick={() => setIsMenuOpen(false)}
-              aria-current={pathname === item.href ? "page" : undefined}
+              aria-current={isCurrent(item.href) ? "page" : undefined}
               className="flex min-h-12 items-center justify-between rounded-xl px-4 text-sm font-semibold uppercase tracking-[0.2em] text-white/75 transition hover:bg-white/[0.06] hover:text-white"
             >
               {item.label}
